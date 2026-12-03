@@ -139,11 +139,11 @@ export const projects = {
     {
       title: "MediaBox",
       description:
-        "Movie and TV browser with trailers, cast and recommendations, debounced search with infinite scroll, genre filters, a watchlist and light/dark themes. The API key stays server-side behind API routes. Scores 100 on every Lighthouse category.",
+        "Movie and TV browser with trailers and recommendations, debounced search with infinite scroll, genre and studio filters, a watchlist and light/dark themes, with requests cached through React Query. Scores 100 on every Lighthouse category.",
       image: project1Image,
       url: "https://github.com/Pruthvik007/mediabox",
       live: "https://mediabox.saipruthvik.in",
-      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      tags: ["React", "TypeScript", "Tailwind CSS", "React Query"],
     },
     {
       title: "Employee Manager",
