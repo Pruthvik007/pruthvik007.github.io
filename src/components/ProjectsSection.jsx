@@ -81,16 +81,32 @@ const ProjectsSection = () => {
                       </span>
                     ))}
                   </div>
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <Button variant="outline" className="w-full gap-2">
-                      <ExternalLink className="h-4 w-4" />
-                      View Project
-                    </Button>
-                  </a>
+                  <div className="flex gap-2">
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1"
+                    >
+                      <Button variant="outline" className="w-full gap-2">
+                        <ExternalLink className="h-4 w-4" />
+                        View Project
+                      </Button>
+                    </a>
+                    {project.live && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1"
+                      >
+                        <Button className="w-full gap-2">
+                          <ExternalLink className="h-4 w-4" />
+                          Live Demo
+                        </Button>
+                      </a>
+                    )}
+                  </div>
                 </CardContent>
               </Card>
             </motion.div>

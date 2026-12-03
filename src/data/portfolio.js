@@ -26,16 +26,16 @@ export const personalInfo = {
   avatar: avatarImg,
   resume: Resume,
   greeting: "Hello, I am",
-  title: "A Full Stack Developer",
+  title: "A Backend Engineer",
   subtitle:
-    "Full Stack Developer with expertise in Java Spring Boot and React. Currently building scalable backend systems and modern web interfaces at SkilloVilla. Passionate about clean architecture, problem-solving, and continuously leveling up.",
+    "Backend engineer (SDE-2) at SkilloVilla. I own backend architecture and platform work across multiple microservices, from design to production.",
   email: "saipruthvik460@gmail.com",
 };
 
 export const socials = [
   { platform: "email", url: "mailto:saipruthvik460@gmail.com", label: "saipruthvik460@gmail.com" },
   { platform: "github", url: "https://github.com/Pruthvik007", label: "Pruthvik007" },
-  { platform: "linkedin", url: "https://www.linkedin.com/in/sai-pruthvik-3515b9314/", label: "Sai Pruthvik" },
+  { platform: "linkedin", url: "https://www.linkedin.com/in/saipruthvik/", label: "Sai Pruthvik" },
 ];
 
 // -----------------------------------------------------------------------------
@@ -58,11 +58,18 @@ export const about = {
 
   experiences: [
     {
+      role: "SDE-2",
+      company: "SkilloVilla",
+      period: "Jun 2026 - Present",
+      description:
+        "Led a company-wide CRM migration end to end: architecture, two-way sync, data migration and a zero-downtime cutover with a rehearsed rollback. Leading the redesign of the product catalog architecture. Designed and built the database migration platform on Liquibase, where every PostgreSQL and MongoDB schema change is versioned, validated and deployed through CI. Designed and built automated API documentation generated and published on every build. Built an event-driven integration layer to n8n workflows with retries for failed events, data pipelines into Snowflake, and CI/CD for shared libraries.",
+    },
+    {
       role: "SDE-1",
       company: "SkilloVilla",
-      period: "2024 - Present",
+      period: "Oct 2024 - Jun 2026",
       description:
-        "Building and maintaining microservices powering SkilloVilla's ed-tech platform. Key contributions include designing transactional service-to-service communication for data consistency, building a unified notification system (WhatsApp, Email, SMS) with runtime-configurable scheduling, integrating Easebuzz and Juspay payment gateways, and automating Zoom recording workflows using AWS S3, Lambda, and Step Functions. Also introduced a Hasura GraphQL layer to accelerate frontend delivery and set up ETL pipelines with Hevo and Snowflake.",
+        "Built the live class platform: scheduling, registration, attendance, reminders and recordings, with recording backup automated on AWS S3, Lambda and Step Functions. Built a unified Notification API (WhatsApp, Email, SMS) across multiple messaging platforms with automatic failover, and a reminders service with runtime-configurable schedules. Integrated Easebuzz and Juspay payment gateways. Built evaluation features and automated grading for coding and SQL exercises. Set up ETL and Reverse ETL pipelines with Hevo and Snowflake, and a Hasura-based GraphQL layer.",
     },
     // Add more experiences here:
     // {
@@ -76,7 +83,7 @@ export const about = {
   education: [
     {
       degree: "Bachelor of Technology",
-      school: "MallaReddy University",
+      school: "Malla Reddy Institute of Technology",
       period: "2018 - 2022",
       description: "",
     },
@@ -99,20 +106,24 @@ export const skills = {
 
   categories: [
     {
-      title: "Frontend",
-      skills: ["React", "JavaScript", "TypeScript", "Tailwind CSS"],
+      title: "Languages",
+      skills: ["Java", "JavaScript", "TypeScript"],
     },
     {
-      title: "Backend",
-      skills: ["Java", "Spring Boot", "Spring Security", "Spring Data JPA", "Node.js", "REST APIs", "GraphQL", "Unit Testing"],
+      title: "Frameworks",
+      skills: ["Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "React", "GraphQL"],
     },
     {
-      title: "Database & Caching",
-      skills: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Snowflake"],
+      title: "Databases",
+      skills: ["PostgreSQL", "MongoDB", "Redis", "Snowflake"],
     },
     {
       title: "Cloud & DevOps",
-      skills: ["AWS", "Docker", "Git", "Gradle"],
+      skills: ["AWS S3", "AWS Lambda", "AWS Step Functions", "AWS AppFlow", "AWS SES", "AWS CloudFormation", "GCP", "Docker"],
+    },
+    {
+      title: "Tools",
+      skills: ["Liquibase", "Gradle", "Jenkins", "Bitbucket Pipelines", "Consul", "Hevo", "n8n", "Pipedream", "Hasura", "Datadog", "JUnit", "Mockito"],
     },
   ],
 };
@@ -128,10 +139,11 @@ export const projects = {
     {
       title: "MediaBox",
       description:
-        "A responsive movie and TV series discovery app built with React and TypeScript. Features include genre-based filtering, personalized watchlists, light/dark theme toggle, and efficient data caching with React Query. Achieves perfect Lighthouse scores across all categories.",
+        "Movie and TV browser with trailers, cast and recommendations, debounced search with infinite scroll, genre filters, a watchlist and light/dark themes. The API key stays server-side behind API routes. Scores 100 on every Lighthouse category.",
       image: project1Image,
-      url: "https://github.com/Pruthvik007/movies-and-series",
-      tags: ["React", "TypeScript", "Tailwind CSS", "React Query"],
+      url: "https://github.com/Pruthvik007/mediabox",
+      live: "https://mediabox.saipruthvik.in",
+      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     },
     {
       title: "Employee Manager",
@@ -144,7 +156,7 @@ export const projects = {
     {
       title: "Ecommerce Backend",
       description:
-        "A Spring Boot backend module featuring role-based authentication with JWT, product management, and order processing. Implements clean entity relationships, RESTful APIs with pagination, and comprehensive unit testing with JUnit and Mockito.",
+        "Store backend with three roles: admins onboard staff, employees manage the product catalog, and customers search products, fill a cart, and place or cancel orders.",
       image: null,
       url: "https://github.com/Pruthvik007/SampleEcommerceApplication",
       tags: ["Java", "Spring Boot", "Spring Security", "JUnit"],
